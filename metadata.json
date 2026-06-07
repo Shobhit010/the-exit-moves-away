@@ -1,0 +1,6 @@
+{
+  "name": "The Exit Moves Away",
+  "description": "An exceptionally polished psychological pursuit game where the exit intelligently avoids you based on your proximity and trajectory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
